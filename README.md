@@ -69,6 +69,34 @@ Proposition de nouveau site pour l'Athlétic Club de Villeneuve d'Ascq, accompag
 <sub><b>Stack :</b> HTML, CSS, JavaScript</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/obigor.jpg" width="100%" alt="O'BIG OR"/><br>
+<b>O'BIG OR</b> <img src="https://img.shields.io/badge/Maquette-8b949e?style=flat-square" alt="Maquette"/><br>
+Proposition de refonte pour un fast-food de Lannoy : carte de 10 burgers maison avec photos, statut ouvert/fermé en temps réel, panier de click & collect avec choix de l'heure de retrait et QR code à imprimer<br>
+<sub><b>Stack :</b> HTML, CSS, JavaScript générés par un script Python, PWA</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/le70food.jpg" width="100%" alt="Le 70 Food"/><br>
+<b>Le 70 Food</b> <img src="https://img.shields.io/badge/Maquette-8b949e?style=flat-square" alt="Maquette"/><br>
+Proposition de site pour un snack de Wattrelos ouvert 7j/7 jusqu'à minuit : identité années 70 tirée du logo, carte complète avec sommaire qui suit le défilement, commande à emporter<br>
+<sub><b>Stack :</b> HTML, CSS, JavaScript générés par un script Python, PWA</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/baraka-snack.jpg" width="100%" alt="Baraka Snack"/><br>
+<b>Baraka Snack</b> <img src="https://img.shields.io/badge/Maquette-8b949e?style=flat-square" alt="Maquette"/><br>
+Proposition de site pour un snack familial de Wattrelos : mise en page inspirée de ses plateaux et de son papier imprimé, horaires sous forme de ticket de caisse qui allume le jour en cours, carte et commande à emporter<br>
+<sub><b>Stack :</b> HTML, CSS, JavaScript générés par un script Python, PWA</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/leersos-football.jpg" width="100%" alt="Leers OS Football"/><br>
+<b>Leers OS Football</b> <img src="https://img.shields.io/badge/Maquette-8b949e?style=flat-square" alt="Maquette"/><br>
+Proposition de site pour un club de foot de 32 équipes : une page qui a l'allure d'un programme de match imprimé, catégories par âge, résultats, partenaires et bulletin de pré-inscription pour les parents<br>
+<sub><b>Stack :</b> HTML, CSS, JavaScript générés par un script Python, PWA</sub>
+</td>
+</tr>
 </table>
 
 ---
