@@ -106,7 +106,7 @@ Proposition de site pour un club de foot de 32 équipes : une page qui a l'allur
 <!-- PROJETS:START -->
 | Projet | Description | Langage | Mis à jour |
 |---|---|---|---|
-| **[persona2-launcher](https://github.com/LempereurTom/persona2-launcher)** | Launcher PC pour les recomps Persona 2 (IS/EP) — en développement | C++ | 2026-12-05 |
+| **[persona2-launcher](https://github.com/LempereurTom/persona2-launcher)** | Launcher PC pour les recomps Persona 2 (IS/EP) — en développement | C++ | 2026-12-07 |
 | **[hatchling](https://github.com/LempereurTom/hatchling)** · [site](https://github.com/LempereurTom/hatchling/releases/latest) | Hatchling : extracteur d'archives sur place + création ZIP/7z, avec interface et menu clic droit façon WinRAR pour Windows 10/11. Fork open source non officiel de HatchZip. In-place archive extractor and ZIP/7z creator with a WinRAR-style UI. | Rust | 2026-12-05 |
 | **[scoop-bucket](https://github.com/LempereurTom/scoop-bucket)** · [site](https://github.com/LempereurTom/hatchling) | Scoop bucket for Hatchling, an open-source ZIP/7z/RAR extractor and archiver for Windows |  | 2026-12-05 |
 | **[ps3-xmb-theme](https://github.com/LempereurTom/ps3-xmb-theme)** · [site](https://github.com/LempereurTom/ps3-xmb) | PS3 XMB · Glass Dusk — the PlayStation 3 interface for Steam (desktop + Big Picture), a Millennium theme. Source: LempereurTom/ps3-xmb | CSS | 2026-11-29 |
