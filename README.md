@@ -1,4 +1,4 @@
-# Salut 👋, moi c'est Tom
+# Salut 👋, moi c'est Paz
 
 Développeur web & applications, fondateur du studio de webdesign **[Snakehound](https://snakehound.fr)**, je crée des sites, des applis et des outils sur mesure.
 
